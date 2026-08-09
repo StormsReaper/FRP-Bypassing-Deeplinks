@@ -59,3 +59,4 @@ intent:#Intent;action=android.settings.LOCATION_SOURCE_SETTINGS
 intent:#Intent;action=android.settings.DEVELOPMENT_SETTINGS
 intent:#Intent;action=android.settings.LOCKSCREEN_SETTINGS
 intent:#Intent;action=android.settings.BIOMETRIC_ENROLL
+intent:#Intent;action=android.settings.BATTERY_SETTINGS
